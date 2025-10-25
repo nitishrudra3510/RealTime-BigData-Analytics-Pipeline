@@ -1,0 +1,52 @@
+spark:
+  # Master configuration
+  master: "local[*]"
+  appName: "RealTimeBigDataPipeline"
+  
+  # Memory settings
+  memory: "4g"
+  driver_memory: "2g"
+  executor_memory: "2g"
+  driver_max_result_size: "1g"
+  
+  # Performance settings
+  shuffle_partitions: 8
+  sql_adaptive_enabled: true
+  sql_adaptive_coalesce_partitions_enabled: true
+  sql_adaptive_skew_join_enabled: true
+  
+  # Serialization
+  serializer: "org.apache.spark.serializer.KryoSerializer"
+  kryo_classes_to_register: "org.apache.spark.sql.types.StructType"
+  
+  # Streaming settings
+  streaming_batch_interval: 5
+  streaming_checkpoint_location: "checkpoints/"
+  
+  # SQL settings
+  sql_execution_arrow_pyspark_enabled: true
+  sql_execution_arrow_max_records_per_batch: 10000
+  
+  # Logging
+  log_level: "WARN"
+  log_conf: "log4j.properties"
+  
+  # Network settings
+  network_timeout: "800s"
+  rpc_ask_timeout: "600s"
+  
+  # Dynamic allocation
+  dynamic_allocation_enabled: false
+  dynamic_allocation_min_executors: 1
+  dynamic_allocation_max_executors: 4
+  
+  # Kafka integration
+  kafka:
+    bootstrap_servers: "localhost:9092"
+    topic: "retail_transactions"
+    group_id: "spark-streaming-group"
+    auto_offset_reset: "earliest"
+    enable_auto_commit: true
+    max_poll_records: 500
+    session_timeout_ms: 30000
+    heartbeat_interval_ms: 10000

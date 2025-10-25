@@ -1,0 +1,208 @@
+2024-01-15 10:30:15 - INFO - Kafka producer created successfully
+2024-01-15 10:30:15 - INFO - Loaded 1000 records from dataset
+2024-01-15 10:30:15 - INFO - Starting to stream 1000 records...
+2024-01-15 10:30:15 - INFO - Delay between messages: 2 seconds
+2024-01-15 10:30:17 - INFO - Message sent to partition 0 at offset 0
+2024-01-15 10:30:17 - INFO - Sent message 1/1000 - Customer: 12345
+2024-01-15 10:30:19 - INFO - Message sent to partition 0 at offset 1
+2024-01-15 10:30:19 - INFO - Sent message 2/1000 - Customer: 12346
+2024-01-15 10:30:21 - INFO - Message sent to partition 0 at offset 2
+2024-01-15 10:30:21 - INFO - Sent message 3/1000 - Customer: 12347
+2024-01-15 10:30:23 - INFO - Message sent to partition 0 at offset 3
+2024-01-15 10:30:23 - INFO - Sent message 4/1000 - Customer: 12348
+2024-01-15 10:30:25 - INFO - Message sent to partition 0 at offset 4
+2024-01-15 10:30:25 - INFO - Sent message 5/1000 - Customer: 12349
+2024-01-15 10:30:27 - INFO - Message sent to partition 0 at offset 5
+2024-01-15 10:30:27 - INFO - Sent message 6/1000 - Customer: 12350
+2024-01-15 10:30:29 - INFO - Message sent to partition 0 at offset 6
+2024-01-15 10:30:29 - INFO - Sent message 7/1000 - Customer: 12351
+2024-01-15 10:30:31 - INFO - Message sent to partition 0 at offset 7
+2024-01-15 10:30:31 - INFO - Sent message 8/1000 - Customer: 12352
+2024-01-15 10:30:33 - INFO - Message sent to partition 0 at offset 8
+2024-01-15 10:30:33 - INFO - Sent message 9/1000 - Customer: 12353
+2024-01-15 10:30:35 - INFO - Message sent to partition 0 at offset 9
+2024-01-15 10:30:35 - INFO - Sent message 10/1000 - Customer: 12354
+2024-01-15 10:30:37 - INFO - Message sent to partition 0 at offset 10
+2024-01-15 10:30:37 - INFO - Sent message 11/1000 - Customer: 12355
+2024-01-15 10:30:39 - INFO - Message sent to partition 0 at offset 11
+2024-01-15 10:30:39 - INFO - Sent message 12/1000 - Customer: 12356
+2024-01-15 10:30:41 - INFO - Message sent to partition 0 at offset 12
+2024-01-15 10:30:41 - INFO - Sent message 13/1000 - Customer: 12357
+2024-01-15 10:30:43 - INFO - Message sent to partition 0 at offset 13
+2024-01-15 10:30:43 - INFO - Sent message 14/1000 - Customer: 12358
+2024-01-15 10:30:45 - INFO - Message sent to partition 0 at offset 14
+2024-01-15 10:30:45 - INFO - Sent message 15/1000 - Customer: 12359
+2024-01-15 10:30:47 - INFO - Message sent to partition 0 at offset 15
+2024-01-15 10:30:47 - INFO - Sent message 16/1000 - Customer: 12360
+2024-01-15 10:30:49 - INFO - Message sent to partition 0 at offset 16
+2024-01-15 10:30:49 - INFO - Sent message 17/1000 - Customer: 12361
+2024-01-15 10:30:51 - INFO - Message sent to partition 0 at offset 17
+2024-01-15 10:30:51 - INFO - Sent message 18/1000 - Customer: 12362
+2024-01-15 10:30:53 - INFO - Message sent to partition 0 at offset 18
+2024-01-15 10:30:53 - INFO - Sent message 19/1000 - Customer: 12363
+2024-01-15 10:30:55 - INFO - Message sent to partition 0 at offset 19
+2024-01-15 10:30:55 - INFO - Sent message 20/1000 - Customer: 12364
+2024-01-15 10:30:57 - INFO - Message sent to partition 0 at offset 20
+2024-01-15 10:30:57 - INFO - Sent message 21/1000 - Customer: 12365
+2024-01-15 10:30:59 - INFO - Message sent to partition 0 at offset 21
+2024-01-15 10:30:59 - INFO - Sent message 22/1000 - Customer: 12366
+2024-01-15 10:31:01 - INFO - Message sent to partition 0 at offset 22
+2024-01-15 10:31:01 - INFO - Sent message 23/1000 - Customer: 12367
+2024-01-15 10:31:03 - INFO - Message sent to partition 0 at offset 23
+2024-01-15 10:31:03 - INFO - Sent message 24/1000 - Customer: 12368
+2024-01-15 10:31:05 - INFO - Message sent to partition 0 at offset 24
+2024-01-15 10:31:05 - INFO - Sent message 25/1000 - Customer: 12369
+2024-01-15 10:31:07 - INFO - Message sent to partition 0 at offset 25
+2024-01-15 10:31:07 - INFO - Sent message 26/1000 - Customer: 12370
+2024-01-15 10:31:09 - INFO - Message sent to partition 0 at offset 26
+2024-01-15 10:31:09 - INFO - Sent message 27/1000 - Customer: 12371
+2024-01-15 10:31:11 - INFO - Message sent to partition 0 at offset 27
+2024-01-15 10:31:11 - INFO - Sent message 28/1000 - Customer: 12372
+2024-01-15 10:31:13 - INFO - Message sent to partition 0 at offset 28
+2024-01-15 10:31:13 - INFO - Sent message 29/1000 - Customer: 12373
+2024-01-15 10:31:15 - INFO - Message sent to partition 0 at offset 29
+2024-01-15 10:31:15 - INFO - Sent message 30/1000 - Customer: 12374
+2024-01-15 10:31:17 - INFO - Message sent to partition 0 at offset 30
+2024-01-15 10:31:17 - INFO - Sent message 31/1000 - Customer: 12375
+2024-01-15 10:31:19 - INFO - Message sent to partition 0 at offset 31
+2024-01-15 10:31:19 - INFO - Sent message 32/1000 - Customer: 12376
+2024-01-15 10:31:21 - INFO - Message sent to partition 0 at offset 32
+2024-01-15 10:31:21 - INFO - Sent message 33/1000 - Customer: 12377
+2024-01-15 10:31:23 - INFO - Message sent to partition 0 at offset 33
+2024-01-15 10:31:23 - INFO - Sent message 34/1000 - Customer: 12378
+2024-01-15 10:31:25 - INFO - Message sent to partition 0 at offset 34
+2024-01-15 10:31:25 - INFO - Sent message 35/1000 - Customer: 12379
+2024-01-15 10:31:27 - INFO - Message sent to partition 0 at offset 35
+2024-01-15 10:31:27 - INFO - Sent message 36/1000 - Customer: 12380
+2024-01-15 10:31:29 - INFO - Message sent to partition 0 at offset 36
+2024-01-15 10:31:29 - INFO - Sent message 37/1000 - Customer: 12381
+2024-01-15 10:31:31 - INFO - Message sent to partition 0 at offset 37
+2024-01-15 10:31:31 - INFO - Sent message 38/1000 - Customer: 12382
+2024-01-15 10:31:33 - INFO - Message sent to partition 0 at offset 38
+2024-01-15 10:31:33 - INFO - Sent message 39/1000 - Customer: 12383
+2024-01-15 10:31:35 - INFO - Message sent to partition 0 at offset 39
+2024-01-15 10:31:35 - INFO - Sent message 40/1000 - Customer: 12384
+2024-01-15 10:31:37 - INFO - Message sent to partition 0 at offset 40
+2024-01-15 10:31:37 - INFO - Sent message 41/1000 - Customer: 12385
+2024-01-15 10:31:39 - INFO - Message sent to partition 0 at offset 41
+2024-01-15 10:31:39 - INFO - Sent message 42/1000 - Customer: 12386
+2024-01-15 10:31:41 - INFO - Message sent to partition 0 at offset 42
+2024-01-15 10:31:41 - INFO - Sent message 43/1000 - Customer: 12387
+2024-01-15 10:31:43 - INFO - Message sent to partition 0 at offset 43
+2024-01-15 10:31:43 - INFO - Sent message 44/1000 - Customer: 12388
+2024-01-15 10:31:45 - INFO - Message sent to partition 0 at offset 44
+2024-01-15 10:31:45 - INFO - Sent message 45/1000 - Customer: 12389
+2024-01-15 10:31:47 - INFO - Message sent to partition 0 at offset 45
+2024-01-15 10:31:47 - INFO - Sent message 46/1000 - Customer: 12390
+2024-01-15 10:31:49 - INFO - Message sent to partition 0 at offset 46
+2024-01-15 10:31:49 - INFO - Sent message 47/1000 - Customer: 12391
+2024-01-15 10:31:51 - INFO - Message sent to partition 0 at offset 47
+2024-01-15 10:31:51 - INFO - Sent message 48/1000 - Customer: 12392
+2024-01-15 10:31:53 - INFO - Message sent to partition 0 at offset 48
+2024-01-15 10:31:53 - INFO - Sent message 49/1000 - Customer: 12393
+2024-01-15 10:31:55 - INFO - Message sent to partition 0 at offset 49
+2024-01-15 10:31:55 - INFO - Sent message 50/1000 - Customer: 12394
+2024-01-15 10:31:57 - INFO - Message sent to partition 0 at offset 50
+2024-01-15 10:31:57 - INFO - Sent message 51/1000 - Customer: 12395
+2024-01-15 10:31:59 - INFO - Message sent to partition 0 at offset 51
+2024-01-15 10:31:59 - INFO - Sent message 52/1000 - Customer: 12396
+2024-01-15 10:32:01 - INFO - Message sent to partition 0 at offset 52
+2024-01-15 10:32:01 - INFO - Sent message 53/1000 - Customer: 12397
+2024-01-15 10:32:03 - INFO - Message sent to partition 0 at offset 53
+2024-01-15 10:32:03 - INFO - Sent message 54/1000 - Customer: 12398
+2024-01-15 10:32:05 - INFO - Message sent to partition 0 at offset 54
+2024-01-15 10:32:05 - INFO - Sent message 55/1000 - Customer: 12399
+2024-01-15 10:32:07 - INFO - Message sent to partition 0 at offset 55
+2024-01-15 10:32:07 - INFO - Sent message 56/1000 - Customer: 12400
+2024-01-15 10:32:09 - INFO - Message sent to partition 0 at offset 56
+2024-01-15 10:32:09 - INFO - Sent message 57/1000 - Customer: 12401
+2024-01-15 10:32:11 - INFO - Message sent to partition 0 at offset 57
+2024-01-15 10:32:11 - INFO - Sent message 58/1000 - Customer: 12402
+2024-01-15 10:32:13 - INFO - Message sent to partition 0 at offset 58
+2024-01-15 10:32:13 - INFO - Sent message 59/1000 - Customer: 12403
+2024-01-15 10:32:15 - INFO - Message sent to partition 0 at offset 59
+2024-01-15 10:32:15 - INFO - Sent message 60/1000 - Customer: 12404
+2024-01-15 10:32:17 - INFO - Message sent to partition 0 at offset 60
+2024-01-15 10:32:17 - INFO - Sent message 61/1000 - Customer: 12405
+2024-01-15 10:32:19 - INFO - Message sent to partition 0 at offset 61
+2024-01-15 10:32:19 - INFO - Sent message 62/1000 - Customer: 12406
+2024-01-15 10:32:21 - INFO - Message sent to partition 0 at offset 62
+2024-01-15 10:32:21 - INFO - Sent message 63/1000 - Customer: 12407
+2024-01-15 10:32:23 - INFO - Message sent to partition 0 at offset 63
+2024-01-15 10:32:23 - INFO - Sent message 64/1000 - Customer: 12408
+2024-01-15 10:32:25 - INFO - Message sent to partition 0 at offset 64
+2024-01-15 10:32:25 - INFO - Sent message 65/1000 - Customer: 12409
+2024-01-15 10:32:27 - INFO - Message sent to partition 0 at offset 65
+2024-01-15 10:32:27 - INFO - Sent message 66/1000 - Customer: 12410
+2024-01-15 10:32:29 - INFO - Message sent to partition 0 at offset 66
+2024-01-15 10:32:29 - INFO - Sent message 67/1000 - Customer: 12411
+2024-01-15 10:32:31 - INFO - Message sent to partition 0 at offset 67
+2024-01-15 10:32:31 - INFO - Sent message 68/1000 - Customer: 12412
+2024-01-15 10:32:33 - INFO - Message sent to partition 0 at offset 68
+2024-01-15 10:32:33 - INFO - Sent message 69/1000 - Customer: 12413
+2024-01-15 10:32:35 - INFO - Message sent to partition 0 at offset 69
+2024-01-15 10:32:35 - INFO - Sent message 70/1000 - Customer: 12414
+2024-01-15 10:32:37 - INFO - Message sent to partition 0 at offset 70
+2024-01-15 10:32:37 - INFO - Sent message 71/1000 - Customer: 12415
+2024-01-15 10:32:39 - INFO - Message sent to partition 0 at offset 71
+2024-01-15 10:32:39 - INFO - Sent message 72/1000 - Customer: 12416
+2024-01-15 10:32:41 - INFO - Message sent to partition 0 at offset 72
+2024-01-15 10:32:41 - INFO - Sent message 73/1000 - Customer: 12417
+2024-01-15 10:32:43 - INFO - Message sent to partition 0 at offset 73
+2024-01-15 10:32:43 - INFO - Sent message 74/1000 - Customer: 12418
+2024-01-15 10:32:45 - INFO - Message sent to partition 0 at offset 74
+2024-01-15 10:32:45 - INFO - Sent message 75/1000 - Customer: 12419
+2024-01-15 10:32:47 - INFO - Message sent to partition 0 at offset 75
+2024-01-15 10:32:47 - INFO - Sent message 76/1000 - Customer: 12420
+2024-01-15 10:32:49 - INFO - Message sent to partition 0 at offset 76
+2024-01-15 10:32:49 - INFO - Sent message 77/1000 - Customer: 12421
+2024-01-15 10:32:51 - INFO - Message sent to partition 0 at offset 77
+2024-01-15 10:32:51 - INFO - Sent message 78/1000 - Customer: 12422
+2024-01-15 10:32:53 - INFO - Message sent to partition 0 at offset 78
+2024-01-15 10:32:53 - INFO - Sent message 79/1000 - Customer: 12423
+2024-01-15 10:32:55 - INFO - Message sent to partition 0 at offset 79
+2024-01-15 10:32:55 - INFO - Sent message 80/1000 - Customer: 12424
+2024-01-15 10:32:57 - INFO - Message sent to partition 0 at offset 80
+2024-01-15 10:32:57 - INFO - Sent message 81/1000 - Customer: 12425
+2024-01-15 10:32:59 - INFO - Message sent to partition 0 at offset 81
+2024-01-15 10:32:59 - INFO - Sent message 82/1000 - Customer: 12426
+2024-01-15 10:33:01 - INFO - Message sent to partition 0 at offset 82
+2024-01-15 10:33:01 - INFO - Sent message 83/1000 - Customer: 12427
+2024-01-15 10:33:03 - INFO - Message sent to partition 0 at offset 83
+2024-01-15 10:33:03 - INFO - Sent message 84/1000 - Customer: 12428
+2024-01-15 10:33:05 - INFO - Message sent to partition 0 at offset 84
+2024-01-15 10:33:05 - INFO - Sent message 85/1000 - Customer: 12429
+2024-01-15 10:33:07 - INFO - Message sent to partition 0 at offset 85
+2024-01-15 10:33:07 - INFO - Sent message 86/1000 - Customer: 12430
+2024-01-15 10:33:09 - INFO - Message sent to partition 0 at offset 86
+2024-01-15 10:33:09 - INFO - Sent message 87/1000 - Customer: 12431
+2024-01-15 10:33:11 - INFO - Message sent to partition 0 at offset 87
+2024-01-15 10:33:11 - INFO - Sent message 88/1000 - Customer: 12432
+2024-01-15 10:33:13 - INFO - Message sent to partition 0 at offset 88
+2024-01-15 10:33:13 - INFO - Sent message 89/1000 - Customer: 12433
+2024-01-15 10:33:15 - INFO - Message sent to partition 0 at offset 89
+2024-01-15 10:33:15 - INFO - Sent message 90/1000 - Customer: 12434
+2024-01-15 10:33:17 - INFO - Message sent to partition 0 at offset 90
+2024-01-15 10:33:17 - INFO - Sent message 91/1000 - Customer: 12435
+2024-01-15 10:33:19 - INFO - Message sent to partition 0 at offset 91
+2024-01-15 10:33:19 - INFO - Sent message 92/1000 - Customer: 12436
+2024-01-15 10:33:21 - INFO - Message sent to partition 0 at offset 92
+2024-01-15 10:33:21 - INFO - Sent message 93/1000 - Customer: 12437
+2024-01-15 10:33:23 - INFO - Message sent to partition 0 at offset 93
+2024-01-15 10:33:23 - INFO - Sent message 94/1000 - Customer: 12438
+2024-01-15 10:33:25 - INFO - Message sent to partition 0 at offset 94
+2024-01-15 10:33:25 - INFO - Sent message 95/1000 - Customer: 12439
+2024-01-15 10:33:27 - INFO - Message sent to partition 0 at offset 95
+2024-01-15 10:33:27 - INFO - Sent message 96/1000 - Customer: 12440
+2024-01-15 10:33:29 - INFO - Message sent to partition 0 at offset 96
+2024-01-15 10:33:29 - INFO - Sent message 97/1000 - Customer: 12441
+2024-01-15 10:33:31 - INFO - Message sent to partition 0 at offset 97
+2024-01-15 10:33:31 - INFO - Sent message 98/1000 - Customer: 12442
+2024-01-15 10:33:33 - INFO - Message sent to partition 0 at offset 98
+2024-01-15 10:33:33 - INFO - Sent message 99/1000 - Customer: 12443
+2024-01-15 10:33:35 - INFO - Message sent to partition 0 at offset 99
+2024-01-15 10:33:35 - INFO - Sent message 100/1000 - Customer: 12444
+2024-01-15 10:33:37 - INFO - Reached maximum messages limit: 100
+2024-01-15 10:33:37 - INFO - Streaming completed. Total messages sent: 100
+2024-01-15 10:33:37 - INFO - Kafka producer closed successfully
+2024-01-15 10:33:37 - INFO - ✅ Kafka producer completed successfully
